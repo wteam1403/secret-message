@@ -123,7 +123,7 @@ function bytesToBinary(bytes) {
 }
 
 function binaryToBytes(binaryText) {
-  const clean = binaryText.replace(/\\s+/g, '');
+  const clean = binaryText.replace(/\s+/g, '');
   if (!clean) throw new Error(t('pasteBinary'));
   if (!/^[01]+$/.test(clean)) throw new Error(t('binaryOnly'));
   if (clean.length % 8 !== 0) throw new Error(t('bitLength'));
