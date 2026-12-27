@@ -8,7 +8,10 @@ A small PHP-served web app that encrypts text in the browser and displays the en
 - AES-256-GCM authenticated encryption.
 - PBKDF2-SHA-256 derives the encryption key from the password.
 - A fresh cryptographically random salt and IV are generated for every encryption.
-- The output is a portable binary string; whitespace is accepted when pasting it back.
+- Portable binary output; whitespace is accepted when pasting it back.
+- English and Persian (RTL) interface.
+- Light and dark themes, with preferences saved locally in the browser.
+- Custom SVG favicon.
 - No message or password is sent to PHP or stored by this project.
 
 ## Requirements
@@ -18,8 +21,6 @@ A small PHP-served web app that encrypts text in the browser and displays the en
 - HTTPS in production. Browsers allow Web Crypto on `localhost` for local development.
 
 ## Run locally
-
-From the project directory:
 
 ```bash
 php -S localhost:8000
